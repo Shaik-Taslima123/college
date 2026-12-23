@@ -1,0 +1,277 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fc;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #123b68;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+/* Navigation */
+nav {
+    background-color: #20558a;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 17px;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* Sections */
+section {
+    padding: 40px;
+    margin: 20px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+}
+
+section h2 {
+    color: #123b68;
+    margin-bottom: 20px;
+}
+
+/* Home Image */
+#home img {
+    width: 80%;
+    max-width: 700px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+/* Courses */
+#courses ul {
+    list-style: none;
+}
+
+#courses li {
+    padding: 10px;
+    margin: 8px auto;
+    background-color: #e8f0fa;
+    max-width: 400px;
+    border-radius: 5px;
+}
+
+/* Footer */
+footer {
+    background-color: #123b68;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    section {
+        padding: 25px;
+        margin: 10px;
+    }
+
+    #home img {
+        width: 100%;
+        height: 200px;
+    }
+}
+/* College Gallery */
+
+.gallery-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.gallery-container img {
+    width: 280px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.gallery-container img:hover {
+    transform: scale(1.05);
+}
+/* Principal Section */
+
+.principal-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    max-width: 850px;
+    margin: auto;
+    text-align: left;
+}
+
+.principal-content img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.principal-content h3 {
+    color: #123b68;
+    margin-bottom: 8px;
+}
+
+.principal-content h4 {
+    margin-bottom: 15px;
+    color: #777;
+}
+
+.principal-content p {
+    line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+    .principal-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+/* Achievements Section */
+
+.achievement-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.achievement-card {
+    background-color: #e8f0fa;
+    padding: 25px;
+    width: 250px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.achievement-card:hover {
+    transform: translateY(-8px);
+    background-color: #d5e5f8;
+}
+
+.achievement-card h3 {
+    color: #123b68;
+    margin-bottom: 15px;
+}
+
+.achievement-card p {
+    line-height: 1.6;
+}
+/* Events Section */
+
+.event-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.event-card {
+    width: 280px;
+    background-color: #e8f0fa;
+    border-radius: 10px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    transition: 0.3s;
+}
+
+.event-card:hover {
+    transform: translateY(-8px);
+}
+
+.event-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.event-card h3 {
+    color: #123b68;
+    margin: 15px;
+}
+
+.event-card p {
+    padding: 0 15px;
+    line-height: 1.5;
+}
+/* Smooth Page Scrolling */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Better Navigation */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+nav a {
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: white;
+    color: #123b68;
+}
+
+/* Better Section Design */
+
+section {
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+/* Better Headings */
+
+section h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+/* Better Footer */
+
+footer {
+    line-height: 1.8;
+}
